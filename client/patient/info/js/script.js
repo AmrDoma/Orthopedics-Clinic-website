@@ -157,7 +157,7 @@ const updateData = async (updatedData) => {
       },
       body: JSON.stringify(updatedData),
     });
-  
+ 
   } catch (error) {
     console.error("Error:", error);
   }
