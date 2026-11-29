@@ -2,7 +2,7 @@ console.log(localStorage.getItem('token'));
 async function checkForToken() {
   const token = localStorage.getItem('token');
   
-  const res = await fetch('http://127.0.0.1:8008/check_token_validity', {
+  const res = await fetch('/check_token_validity', {
     headers: {
       Authorization: `Bearer ${token}`,
     },

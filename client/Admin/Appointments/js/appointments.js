@@ -13,7 +13,7 @@ const searchInput = document.getElementById('search');
 
 let appointmentsData = []; // Define this globally to store the fetched data
 
-fetch("http://localhost:8008/get_appointments", {
+fetch("/get_appointments", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",
@@ -151,7 +151,7 @@ async function deleteAppointment(appointmentId) {
 
 try{
   const response = await fetch(
-        "http://localhost:8008/cancel_appointment",
+        "/cancel_appointment",
         {
           method: "DELETE",
           headers: {
@@ -242,7 +242,7 @@ document.addEventListener("DOMContentLoaded", function () {
 async function UpdateAppointmentForm(AppointmentData) {
     try {
       const response = await fetch(
-        "http://localhost:8008/edit_appointment_admin",
+        "/edit_appointment_admin",
         {
           method: "PATCH",
           headers: {

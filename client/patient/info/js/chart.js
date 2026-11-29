@@ -81,7 +81,7 @@ const chartConfig = {
 
 const getChartData = async () => {
   try {
-    const response = await fetch("http://localhost:8008/get_Avg_rating", {
+    const response = await fetch("/get_Avg_rating", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",

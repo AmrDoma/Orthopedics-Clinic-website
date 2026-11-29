@@ -443,7 +443,7 @@ document.getElementById("checkForDateBtn").addEventListener("click", async (even
 // Check for available slots
 async function checkAvailableSlots(date) {
   try {
-    const response = await fetch("http://localhost:8008/get_available_doctor", {
+    const response = await fetch("/get_available_doctor", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -496,7 +496,7 @@ document.getElementById("submitAppointmentBtn").addEventListener("click", async 
 
 async function scheduleAppointment(appointmentsObj) {
   try {
-    const response = await fetch("http://localhost:8008/appointment_booking", {
+    const response = await fetch("/appointment_booking", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

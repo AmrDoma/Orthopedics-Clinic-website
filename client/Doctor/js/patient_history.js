@@ -301,7 +301,7 @@ async function getHistory() {
   allergiesDetails.innerHTML = getMedicalHistory([], false);
   appointmentsDetails.innerHTML = getMedicalHistory([], false);
   try {
-    const response = await fetch("http://localhost:8008/get_lifetime_doctor_patients", {
+    const response = await fetch("/get_lifetime_doctor_patients", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",

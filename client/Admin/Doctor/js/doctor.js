@@ -14,7 +14,7 @@
     let doctorData = []; // Define this globally to store the fetched data
 
 
-    fetch("http://localhost:8008/get_doctors", {
+    fetch("/get_doctors", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",
@@ -151,7 +151,7 @@ async function deleteAppointment(DoctorEmail) {
 
 try{
   const response = await fetch(
-        "http://localhost:8008/delete_user",
+        "/delete_user",
         {
           method: "DELETE",
           headers: {
@@ -240,7 +240,7 @@ document.addEventListener("DOMContentLoaded", function () {
 async function UpdateDoctorForm(employeeData) {
     try {
       const response = await fetch(
-        "http://localhost:8008/edit_doctor",
+        "/edit_doctor",
         {
           method: "PATCH",
           headers: {

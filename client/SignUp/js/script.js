@@ -63,7 +63,7 @@ async function register() {
   }
 
   try {
-    const response = await fetch("http://localhost:8008/register", {
+    const response = await fetch("/register", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

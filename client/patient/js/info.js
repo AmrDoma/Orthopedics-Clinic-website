@@ -1,7 +1,7 @@
 import { landingMedicalHistory } from "./history.js";
 import { landingMedicalImages } from "./images.js";
 async function getPersonalData() {
-  const response = await fetch("http://localhost:8008/get_patient_info", {
+  const response = await fetch("/get_patient_info", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

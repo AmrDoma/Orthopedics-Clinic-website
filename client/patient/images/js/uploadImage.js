@@ -100,7 +100,7 @@ const getImageUrlAndPost = async () => {
 
 const uploadData = async (uploadedData) => {
   try {
-    const response = await fetch("http://localhost:8008/add_medical_image", {
+    const response = await fetch("/add_medical_image", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

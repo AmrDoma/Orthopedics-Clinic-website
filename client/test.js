@@ -1,4 +1,4 @@
-// fetch('http://localhost:8008/', {
+// fetch('/', {
 //     method: 'GET',
 //     headers: {
 //       'Content-Type': 'application/json'
@@ -16,7 +16,7 @@
 
 
 
-fetch('http://localhost:8008/check_token', {
+fetch('/check_token', {
   method: 'GET',
   headers: {
     'Content-Type': 'application/json',

@@ -23,7 +23,7 @@ async function handleSubmit(appointmentId, newDate){
       })
       .then(async (result) => {
         if (result.isConfirmed) {
-          const response = await fetch("http://localhost:8008/edit_appointment",{
+          const response = await fetch("/edit_appointment",{
             method:"PATCH",
             headers:{
               "Content-Type":"application/json",

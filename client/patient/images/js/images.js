@@ -40,7 +40,7 @@ function getImages(category) {
     "md:grid-cols-3"
   );
   imgContainer.classList.add("place-items-center");
-  fetch("http://127.0.0.1:8008/medical_images", {
+  fetch("/medical_images", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

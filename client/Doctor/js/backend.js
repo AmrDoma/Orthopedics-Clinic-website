@@ -3,7 +3,7 @@ const drEmail = document.getElementById('drEmail');
 const drPhone = document.getElementById('drPhone');
 const drAddress= document.getElementById('drAddress');
 
-fetch("http://localhost:8008/personal_data", {
+fetch("/personal_data", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",

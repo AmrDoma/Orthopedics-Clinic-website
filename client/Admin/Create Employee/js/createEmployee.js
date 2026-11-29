@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", function () {
 async function postEmployeeForm(employeeData) {
     try {
       const response = await fetch(
-        "http://localhost:8008/create_employee",
+        "/create_employee",
         {
           method: "POST",
           headers: {

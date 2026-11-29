@@ -16,11 +16,11 @@ if (localStorage.getItem("token") != null) {
   console.log(localStorage.getItem("token"));
   console.log(localStorage.getItem("role"));
   if (localStorage.getItem("role") == "patient") {
-    window.location.href = "http://127.0.0.1:5500/client/patient/patient.html";
+    window.location.href = "/client/patient/patient.html";
   } else if (localStorage.getItem("role") == "doctor") {
-    window.location.href = "http://127.0.0.1:5500/client/Doctor/doctor.html";
+    window.location.href = "/client/Doctor/doctor.html";
   } else if (localStorage.getItem("role") == "admin") {
-    window.location.href = "http://127.0.0.1:5500/client/Admin/admin.html";
+    window.location.href = "/client/Admin/admin.html";
   }
 }
 function login() {
@@ -37,7 +37,7 @@ function login() {
     return;
   }
 
-  fetch("http://localhost:8008/login", {
+  fetch("/login", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -62,7 +62,7 @@ function login() {
             showConfirmButton: false,
           }).then(() => {
             window.location.href =
-              "http://127.0.0.1:5500/client/patient/patient.html";
+              "/client/patient/patient.html";
           });
         } else if (data.role == "doctor") {
           Swal.fire({
@@ -73,7 +73,7 @@ function login() {
             showConfirmButton: false,
           }).then(() => {
             window.location.href =
-              "http://127.0.0.1:5500/client/Doctor/doctor.html";
+              "/client/Doctor/doctor.html";
           });
         } else if (data.role == "admin") {
           Swal.fire({
@@ -84,7 +84,7 @@ function login() {
             showConfirmButton: false,
           }).then(() => {
             window.location.href =
-              "http://127.0.0.1:5500/client/Admin/admin.html";
+              "/client/Admin/admin.html";
 
           });
         }

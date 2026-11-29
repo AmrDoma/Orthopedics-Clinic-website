@@ -260,7 +260,7 @@ async function getHistory() {
   allergiesDetails.innerHTML = getMedicalHistory([], false);
   appointmentsDetails.innerHTML = getMedicalHistory([], false);
   try {
-    const response = await fetch("http://localhost:8008/get_medical_history", {
+    const response = await fetch("/get_medical_history", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
@@ -319,7 +319,7 @@ getHistory();
 async function getInfo() {
   try {
     patientInfo.innerHTML = personalInfoSkeleton({}, false);
-    const response = await fetch("http://localhost:8008/personal_data", {
+    const response = await fetch("/personal_data", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",

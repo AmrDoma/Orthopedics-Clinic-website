@@ -37,7 +37,7 @@ const resetPassword = async (e) => {
       });
       return;
     }
-    const response= await fetch(`http://localhost:8008/reset_password/${localStorage.getItem('reset_token')}`, {
+    const response= await fetch(`/reset_password/${localStorage.getItem('reset_token')}`, {
       method: 'PATCH',
       headers: {
         'Content-Type': 'application/json'
@@ -59,7 +59,7 @@ const resetPassword = async (e) => {
       localStorage.removeItem("reset_token");
       localStorage.removeItem("reset_email");
       setTimeout(() => {
-        window.location.href = "http://127.0.0.1:5500/client/Login/Login.html";
+        window.location.href = "/client/Login/Login.html";
       }, 1500);
     } else {
       Swal.fire({

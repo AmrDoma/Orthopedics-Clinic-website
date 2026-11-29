@@ -1,6 +1,6 @@
 async function fetchAppointments() {
   try {
-    const response = await fetch("http://localhost:8008/get_patient_appointments", {
+    const response = await fetch("/get_patient_appointments", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",

@@ -27,7 +27,7 @@ async function handleDelete(e) {
       })
       .then(async (result) => {
         if (result.isConfirmed) {
-          const response = await fetch(`http://localhost:8008/delete_history`, {
+          const response = await fetch(`/delete_history`, {
             method: "DELETE",
             headers: {
               "Content-Type": "application/json",

@@ -24,7 +24,7 @@ async function handleCancel(appointmentId){
       })
       .then(async (result) => {
         if (result.isConfirmed) {
-          const response = await fetch("http://localhost:8008/cancel_appointment",{
+          const response = await fetch("/cancel_appointment",{
             method:"DELETE",
             headers:{
               "Content-Type":"application/json",

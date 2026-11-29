@@ -69,7 +69,7 @@ if (localStorage.getItem("token") === null) {
 }
 
 
-fetch ("http://localhost:8008/get_today_appointments", {
+fetch ("/get_today_appointments", {
   method: "GET",
   headers: {
     "Content-Type": "application/json",
@@ -154,7 +154,7 @@ function getActiveAppointmentID() {
 function getPatientInfo(){
 let currentAppointment = JSON.parse(localStorage.getItem('activeAppointment'));
 if (activeAppointment && activeAppointment.patientId) {
-  fetch("http://localhost:8008/get_patient_info", {
+  fetch("/get_patient_info", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -577,7 +577,7 @@ function confirmAppointment(id) {
   displayActiveAppointment();
 }
 
-fetch("http://localhost:8008/personal_data", {
+fetch("/personal_data", {
   method: "GET",
   headers: {
     "Content-Type": "application/json",
@@ -850,7 +850,7 @@ let durations=[
 
 
 function confirmCancel(){
-  fetch ("http://localhost:8008/cancel_appointment", {
+  fetch ("/cancel_appointment", {
     method: "DELETE",
     headers: {
       "Content-Type": "application/json",
@@ -939,7 +939,7 @@ let dosage = dosages[i].value;
   const appointmentId = getActiveAppointmentID();
 
 
-  fetch ("http://localhost:8008/complete_appointment", {
+  fetch ("/complete_appointment", {
     method: "PATCH",
     headers: {
       "Content-Type": "application/json",

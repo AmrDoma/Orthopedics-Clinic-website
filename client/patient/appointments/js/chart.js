@@ -97,7 +97,7 @@ const chartConfig = {
 
 async function getData(){
   try{
-    const response = await fetch('http://localhost:8008/get_number_of_app_per_month', {
+    const response = await fetch('/get_number_of_app_per_month', {
       method: 'GET',
       headers: {
         'Content-Type': 'application/json',

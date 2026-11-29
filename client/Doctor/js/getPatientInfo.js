@@ -2,7 +2,7 @@ function getPatientInfo() {
   let currentAppointment = JSON.parse(localStorage.getItem('activeAppointment'));
   console.log(currentAppointment);
   if (activeAppointment && activeAppointment.patientId) {
-    fetch("http://localhost:8008/get_patient_info", {
+    fetch("/get_patient_info", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

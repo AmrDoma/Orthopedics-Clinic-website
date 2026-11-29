@@ -1,5 +1,5 @@
 
-fetch("http://localhost:8008/Dashboard", {
+fetch("/Dashboard", {
     method: "GET",
     headers: {
       "Content-Type": "application/json",
@@ -49,7 +49,7 @@ const searchInput = document.getElementById('search');
 
 let appointmentsData = []; // Define this globally to store the fetched data
 
-// fetch("http://localhost:8008/Dashboard", {
+// fetch("/Dashboard", {
 //     method: "GET",
 //     headers: {
 //         "Content-Type": "application/json",
@@ -75,7 +75,7 @@ let appointmentsData = []; // Define this globally to store the fetched data
 
 async function getDashboardData() {
     try {
-        const response = await fetch("http://localhost:8008/Dashboard", {
+        const response = await fetch("/Dashboard", {
             method: "GET",
             headers: {  
                 "Content-Type": "application/json",
@@ -211,7 +211,7 @@ async function deleteAppointment(appointmentId) {
 
 try{
   const response = await fetch(
-        "http://localhost:8008/cancel_appointment",
+        "/cancel_appointment",
         {
           method: "DELETE",
           headers: {
@@ -288,7 +288,7 @@ document.addEventListener("DOMContentLoaded", function () {
 async function UpdateAppointmentForm(AppointmentData) {
     try {
       const response = await fetch(
-        "http://localhost:8008/edit_appointment_admin",
+        "/edit_appointment_admin",
         {
           method: "PATCH",
           headers: {
@@ -322,7 +322,7 @@ async function UpdateAppointmentForm(AppointmentData) {
 //Charts
 
 
-fetch("http://localhost:8008/Dashboard", {
+fetch("/Dashboard", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",
@@ -528,7 +528,7 @@ fetch("http://localhost:8008/Dashboard", {
 
 
 //Pie chart
-fetch("http://localhost:8008/get_count_of_allapps", {
+fetch("/get_count_of_allapps", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",

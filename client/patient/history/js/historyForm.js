@@ -64,7 +64,7 @@ async function postHistoryForm() {
       .then(async (result) => {
         if (result.isConfirmed) {
           const response = await fetch(
-            "http://localhost:8008/add_to_medical_history",
+            "/add_to_medical_history",
             {
               method: "POST",
               headers: {

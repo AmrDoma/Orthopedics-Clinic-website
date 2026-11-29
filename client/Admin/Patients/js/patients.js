@@ -11,7 +11,7 @@
 const searchInput = document.getElementById('search');
 
 let patientData = [];
-fetch("http://localhost:8008/get_patients", {
+fetch("/get_patients", {
     method: "GET",
     headers: {
         "Content-Type": "application/json",
@@ -152,7 +152,7 @@ async function deleteAppointment(patientEmail) {
 
 try{
   const response = await fetch(
-        "http://localhost:8008/delete_user",
+        "/delete_user",
         {
           method: "DELETE",
           headers: {
@@ -183,7 +183,7 @@ catch (error) {
 
   // try {
   //   const response = await fetch(
-  //     "http://localhost:8008/add_to_medical_history",
+  //     "/add_to_medical_history",
   //     {
   //       method: "POST",
   //       headers: {
@@ -273,7 +273,7 @@ document.addEventListener("DOMContentLoaded", function () {
 async function UpdatePatientForm(patientData) {
     try {
       const response = await fetch(
-        "http://localhost:8008/edit_patient",
+        "/edit_patient",
         {
           method: "PATCH",
           headers: {

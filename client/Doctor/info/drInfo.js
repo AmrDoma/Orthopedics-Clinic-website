@@ -47,7 +47,7 @@ document.getElementById('sideCloseBtn').addEventListener('click', function() {
   document.getElementById('sidebar').style.transform = 'translateX(-100%)';
 });
 //fetch function to get user data from the server
-fetch("http://localhost:8008/personal_data", {
+fetch("/personal_data", {
   method: "GET",
   headers: {
     "Content-Type": "application/json",
@@ -159,7 +159,7 @@ const getImageUrlAndUpdateData = async () => {
 
 const updateData = async (updatedData) => {
   try {
-    const response = await fetch("http://localhost:8008/update_data", {
+    const response = await fetch("/update_data", {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json",

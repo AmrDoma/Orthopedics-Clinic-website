@@ -22,7 +22,7 @@ const deleteImage = async (imageId) => {
       })
       .then(async (result) => {
         if (result.isConfirmed) {
-          const response = await fetch("http://localhost:8008/delete_medical_image", {
+          const response = await fetch("/delete_medical_image", {
             method: "DELETE",
             headers: {
               "Content-Type": "application/json",

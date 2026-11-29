@@ -6,7 +6,7 @@ let diagnosisSlot;
 let treatmentsSlot;
 
 startLoading();
-fetch("http://localhost:8008/all_appointments", {
+fetch("/all_appointments", {
     method: "GET",
     headers: {
       "Content-Type": "application/json",

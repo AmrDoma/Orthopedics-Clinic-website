@@ -18,7 +18,7 @@ const forgetPassword = async (e) => {
       return;
     }
 
-    const response = await fetch('http://localhost:8008/forget_password', {
+    const response = await fetch('/forget_password', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
