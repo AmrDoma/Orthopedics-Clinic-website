@@ -8,6 +8,18 @@ import bcrypt
 from bson.objectid import ObjectId
 from flask_mail import Mail, Message
 import secrets
+import os
+from dotenv import load_dotenv
+
+# Load server/main_server/.env no matter which directory the server is started from
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
+
+SECRET_KEY = os.environ.get("SECRET_KEY")
+if not SECRET_KEY:
+    raise RuntimeError(
+        "SECRET_KEY is not set. Copy server/main_server/.env.example to .env and set it."
+    )
+
 uri = "mongodb://localhost:27017/"
 
 # Create a new client and connect to the server
@@ -16,8 +28,8 @@ uri = "mongodb://localhost:27017/"
 app = Flask(__name__)
 CORS(app)
 client = MongoClient(uri)
-app.config['SECRET_KEY'] = 'r-DbyQUte22QfwuUYTY0KQ'
-app.config['REFRESH_SECRET_KEY'] = 'r-DbyQUtefufnmfdusaYTY0KQ'
+# flask-jwt-extended signs both access and refresh tokens with this key
+app.config['SECRET_KEY'] = SECRET_KEY
 db=client['orthopedic-clinic']
 users = db['users']
 appointment=db['appointments']
